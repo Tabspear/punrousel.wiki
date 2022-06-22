@@ -1,1 +1,1 @@
-This carousel would include pictures of popular developer pundits and this pictures when clicked would lead to their profiles, also can be shared across popular social media profiles.
+This carousel would include pictures of popular developer pundits and this pictures when clicked would lead to their profiles, it would have a local server also can be shared across popular social media profiles.
